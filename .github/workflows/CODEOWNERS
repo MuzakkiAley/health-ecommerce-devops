@@ -1,0 +1,14 @@
+# Global owner
+* @muzakki
+
+# Backend
+/src/controllers/ @muzakki
+/src/models/ @muzakki
+/src/services/ @muzakki
+
+# Frontend
+/src/components/ @muzakki
+/src/pages/ @muzakki
+
+# CI/CD
+/.github/ @muzakki
